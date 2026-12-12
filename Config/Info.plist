@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>download.homelabx.chi</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>chi</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>vietcombankmobile</string>
+		<string>momo</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>chi. dùng camera để quét mã VietQR.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>chi. dùng Face ID để khóa ứng dụng.</string>
+</dict>
+</plist>
